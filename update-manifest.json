@@ -1,13 +1,13 @@
 {
   "schema": 1,
-  "version": "0.4.11",
-  "notes": "总览版本卡直达更新分区；自动检查默认开启，新版本提醒保留至用户处理。 更新检查间隔改为分钟，默认 60 分钟，支持一分钟调度，并兼容旧小时设置的实际时长。 检测到更新后一次点击完成下载、校验、安装与重启，取消或失败不进入安装。",
+  "version": "0.4.25",
+  "notes": "PNG 可直接拖到具体部位或通过「添加候选」入库；导入支持逐项审查、部分失败重试和中断后继续，移除的候选可从回收站恢复。 局部预设可选择具体部位并预览变更；投稿可一次添加多张 PNG，作者资料保留非冲突修改并明确提示冲突。 原图和候选的大图预览跟随窗口自适应，长清单可独立滚动；搜索兼容中文输入法和连续键盘浏览，确认操作就地反馈进度及失败。",
   "assets": [
     {
       "platform": "win-x86_64",
-      "url": "https://github.com/qwqqvq123456/astral-party-mod-manager-assets/releases/download/v0.4.11/APMM-0.4.11-windows-x86_64-legacy-bridge.zip",
-      "sha256": "171bf1398eceabe7a4de4dcfed822fa1b1f6d956a7e5869c0afdfcb7e88620ed",
-      "bytes": 5919021
+      "url": "https://github.com/qwqqvq123456/astral-party-mod-manager-assets/releases/download/v0.4.25/APMM-0.4.25-windows-x86_64-legacy-bridge.zip",
+      "sha256": "91d29b95d84f8bd591d08eb79b47c82e746ed4b3bfdb8cef5a25e29cc775d422",
+      "bytes": 7259780
     }
   ]
 }

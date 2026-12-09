@@ -10,16 +10,16 @@
 
 | 适用场景 | 下载 |
 | --- | --- |
-| 便携版 | [APMM 0.4.11 便携版](https://github.com/qwqqvq123456/astral-party-mod-manager-assets/releases/download/v0.4.11/APMM-0.4.11-windows-x86_64-portable.zip)：解压后打开 `APMM-0.4.11` 文件夹运行 |
-| 固定安装 | [APMM 0.4.11 安装版](https://github.com/qwqqvq123456/astral-party-mod-manager-assets/releases/download/v0.4.11/APMM-0.4.11-windows-x86_64.msi) |
+| 便携版 | [APMM 0.4.25 便携版](https://github.com/qwqqvq123456/astral-party-mod-manager-assets/releases/download/v0.4.25/APMM-0.4.25-windows-x86_64-portable.zip)：解压后打开 `APMM-0.4.25` 文件夹运行 |
+| 固定安装 | [APMM 0.4.25 安装版](https://github.com/qwqqvq123456/astral-party-mod-manager-assets/releases/download/v0.4.25/APMM-0.4.25-windows-x86_64.msi) |
 
-旧版自动更新使用 [兼容包](https://github.com/qwqqvq123456/astral-party-mod-manager-assets/releases/tag/v0.4.11)，每个发行包附带 ".sha256" 校验文件。
+旧版自动更新使用 [兼容包](https://github.com/qwqqvq123456/astral-party-mod-manager-assets/releases/tag/v0.4.25)，每个发行包附带 ".sha256" 校验文件。
 
 ## 原图预览
 
-[完整 preview-v4 预览包](https://github.com/qwqqvq123456/astral-party-mod-manager-assets/releases/tag/preview-v4)由官方资源提取后以质量 50 编码为有损 WebP，保留尺寸和透明度，包含角色、卡面、怪物、芯片和鼠标。完整清单为 `preview-manifest-v4.json`；旧版通过 `preview-manifest.json` 获取固定资源集合的兼容包。PNG 原图不进入预览下载包。
+[完整 preview-v5 预览包](https://github.com/qwqqvq123456/astral-party-mod-manager-assets/releases/tag/preview-legacy)使用质量 50 的有损 WebP，保留原图尺寸和透明通道。当前客户端读取 "preview-manifest-v5.json"，旧客户端继续读取对应的固定资源集合清单 "preview-manifest-v4.json" 或 "preview-manifest.json"。
 
-预览更新独立于软件更新。8 个当前游戏目录已移除的历史项目保留旧预览，其他原图来自游戏 3.3.0 的本次提取。
+预览版本独立于应用版本。8 个历史项目沿用已核验的旧预览，其他原图来自游戏 3.3.0 的提取结果。
 
 ## 目录
 
