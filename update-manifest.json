@@ -1,13 +1,13 @@
 {
   "schema": 1,
-  "version": "0.4.25",
-  "notes": "PNG 可直接拖到具体部位或通过「添加候选」入库；导入支持逐项审查、部分失败重试和中断后继续，移除的候选可从回收站恢复。 局部预设可选择具体部位并预览变更；投稿可一次添加多张 PNG，作者资料保留非冲突修改并明确提示冲突。 原图和候选的大图预览跟随窗口自适应，长清单可独立滚动；搜索兼容中文输入法和连续键盘浏览，确认操作就地反馈进度及失败。",
+  "version": "0.4.29",
+  "notes": "插件市场将仍在开发中的资产工具与游戏 UI 预览标为“敬请期待”，暂不提供在线检查和下载；保留本地 ZIP 管理与已安装版本信息。 公共资源索引支持独立签名资料包、自动检查与更新提醒；新身份和匹配规则可单独更新，缺少预览图不阻止导入、包和预设使用。 内置规则新增 220 个资源槽位，覆盖新角色、角色新皮肤、怪物、卡面、筹码和装扮；官方 Hero 命名的怪物按实际归属显示，保持原注册槽位。",
   "assets": [
     {
       "platform": "win-x86_64",
-      "url": "https://github.com/qwqqvq123456/astral-party-mod-manager-assets/releases/download/v0.4.25/APMM-0.4.25-windows-x86_64-legacy-bridge.zip",
-      "sha256": "91d29b95d84f8bd591d08eb79b47c82e746ed4b3bfdb8cef5a25e29cc775d422",
-      "bytes": 7259780
+      "url": "https://github.com/qwqqvq123456/astral-party-mod-manager-assets/releases/download/v0.4.29/APMM-0.4.29-windows-x86_64-legacy-bridge.zip",
+      "sha256": "024d22342204594ff74ce543a0c51086c4179bb9400b8dd534ec48341c35f5bf",
+      "bytes": 7558344
     }
   ]
 }

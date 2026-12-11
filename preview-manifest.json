@@ -1,27 +1,27 @@
 {
   "schema": 2,
-  "version": "5",
+  "version": "6",
   "bundles": [
     {
       "key": "cards",
-      "version": "5",
-      "bundleUrl": "https://github.com/qwqqvq123456/astral-party-mod-manager-assets/releases/download/preview-legacy/astral-party-previews-cards-preview-v5-compat.zip",
+      "version": "6",
+      "bundleUrl": "https://github.com/qwqqvq123456/astral-party-mod-manager-assets/releases/download/preview-legacy/astral-party-previews-cards-preview-v6-compat.zip",
       "sha256": "b1c11c3b12fd4f2c78854dba060e503f4e2da07a937356de09f905ca24b4160d",
       "bytes": 4112380,
       "files": 157
     },
     {
       "key": "heroes",
-      "version": "5",
-      "bundleUrl": "https://github.com/qwqqvq123456/astral-party-mod-manager-assets/releases/download/preview-legacy/astral-party-previews-heroes-preview-v5-compat.zip",
-      "sha256": "638650cf423b1a8e8fb3d8fec07f4fb65134b4e2ea8623c2108382ccf3503ffe",
-      "bytes": 63790978,
+      "version": "6",
+      "bundleUrl": "https://github.com/qwqqvq123456/astral-party-mod-manager-assets/releases/download/preview-legacy/astral-party-previews-heroes-preview-v6-compat.zip",
+      "sha256": "0c5fa91b0841f87c2d91bdde0afe2579e254ba7133c495e552f155c019548d7e",
+      "bytes": 63790968,
       "files": 1371
     },
     {
       "key": "monsters",
-      "version": "5",
-      "bundleUrl": "https://github.com/qwqqvq123456/astral-party-mod-manager-assets/releases/download/preview-legacy/astral-party-previews-monsters-preview-v5-compat.zip",
+      "version": "6",
+      "bundleUrl": "https://github.com/qwqqvq123456/astral-party-mod-manager-assets/releases/download/preview-legacy/astral-party-previews-monsters-preview-v6-compat.zip",
       "sha256": "f1f4183988bc32dd22667beb3ca09f6aa40656d1986a246ea72213570138788d",
       "bytes": 9729698,
       "files": 191
