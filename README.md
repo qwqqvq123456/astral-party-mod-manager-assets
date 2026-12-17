@@ -10,10 +10,10 @@
 
 | 适用场景 | 下载 |
 | --- | --- |
-| 便携版 | [APMM 0.4.29 便携版](https://github.com/qwqqvq123456/astral-party-mod-manager-assets/releases/download/v0.4.29/APMM-0.4.29-windows-x86_64-portable.zip)：解压后打开 `APMM-0.4.29` 文件夹运行 |
-| 固定安装 | [APMM 0.4.29 安装版](https://github.com/qwqqvq123456/astral-party-mod-manager-assets/releases/download/v0.4.29/APMM-0.4.29-windows-x86_64.msi) |
+| 便携版 | [APMM 0.4.31 便携版](https://github.com/qwqqvq123456/astral-party-mod-manager-assets/releases/download/v0.4.31/APMM-0.4.31-windows-x86_64-portable.zip)：解压后打开 `APMM-0.4.31` 文件夹运行 |
+| 固定安装 | [APMM 0.4.31 安装版](https://github.com/qwqqvq123456/astral-party-mod-manager-assets/releases/download/v0.4.31/APMM-0.4.31-windows-x86_64.msi) |
 
-旧版自动更新使用 [兼容包](https://github.com/qwqqvq123456/astral-party-mod-manager-assets/releases/tag/v0.4.29)，每个发行包附带 ".sha256" 校验文件。
+旧版自动更新使用 [兼容包](https://github.com/qwqqvq123456/astral-party-mod-manager-assets/releases/tag/v0.4.31)，每个发行包附带 ".sha256" 校验文件。
 
 ## 原图预览
 

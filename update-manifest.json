@@ -1,13 +1,13 @@
 {
   "schema": 1,
-  "version": "0.4.29",
-  "notes": "插件市场将仍在开发中的资产工具与游戏 UI 预览标为“敬请期待”，暂不提供在线检查和下载；保留本地 ZIP 管理与已安装版本信息。 公共资源索引支持独立签名资料包、自动检查与更新提醒；新身份和匹配规则可单独更新，缺少预览图不阻止导入、包和预设使用。 内置规则新增 220 个资源槽位，覆盖新角色、角色新皮肤、怪物、卡面、筹码和装扮；官方 Hero 命名的怪物按实际归属显示，保持原注册槽位。",
+  "version": "0.4.31",
+  "notes": "更新提醒可直接启动一次点击的下载、校验与安全交接流程；APX 主入口按当前状态直达安装、修复或 Mod 管理。 资源索引提醒支持直接进入签名验证和后台激活；无匹配资源时可一步清除当前筛选。 候选回收恢复改为逐条可见、一键安全恢复；移除 Mod 包导入的空向导页与可跳过的 PNG 分析步骤。 APX 新增 Steam 国服测试版渠道，使用独立清单、下载缓存与备份，并与正式版共用 Steam 国服目录和安装状态。 检查任一 Steam 国服渠道时同时刷新两份清单；总览在确认 Steam APX 已安装后提示较新渠道与版本，由玩家手动切换。",
   "assets": [
     {
       "platform": "win-x86_64",
-      "url": "https://github.com/qwqqvq123456/astral-party-mod-manager-assets/releases/download/v0.4.29/APMM-0.4.29-windows-x86_64-legacy-bridge.zip",
-      "sha256": "024d22342204594ff74ce543a0c51086c4179bb9400b8dd534ec48341c35f5bf",
-      "bytes": 7558344
+      "url": "https://github.com/qwqqvq123456/astral-party-mod-manager-assets/releases/download/v0.4.31/APMM-0.4.31-windows-x86_64-legacy-bridge.zip",
+      "sha256": "a9eaf2d0178c472cdf4e92762dc0a650b1f4f1fe1d2905746aa9a3fecc7667aa",
+      "bytes": 7570631
     }
   ]
 }
